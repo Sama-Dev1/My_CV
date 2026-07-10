@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saif Eldeen Sameh | Saker - Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .project-detail-header {
+            text-align: center;
+            padding: 120px 20px 60px;
+            background: linear-gradient(135deg, rgba(25, 20, 35, 0.9), rgba(15, 12, 20, 0.9));
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            margin-bottom: 60px;
+        }
+
+        .project-detail-header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #fff, #a0a0a0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .project-meta {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .meta-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #d0d0d0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .project-hero-img {
+            max-width: 900px;
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            margin: 0 auto 40px;
+            display: block;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .project-content-body {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+            color: #e0e0e0;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .project-content-body h2 {
+            font-size: 2rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .project-content-body p {
+            margin-bottom: 20px;
+        }
+
+        .project-tech-stack {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+            justify-content: center;
+        }
+
+        .tech-badge {
+            background: rgba(26, 26, 46, 0.8);
+            color: #4facfe;
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: 1px solid rgba(79, 172, 254, 0.3);
+            font-weight: 500;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .tech-badge:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(79, 172, 254, 0.3);
+            border-color: rgba(79, 172, 254, 0.6);
+        }
+
+        .project-actions {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 50px;
+            margin-bottom: 80px;
+        }
+
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .btn-live {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: #fff;
+            box-shadow: 0 10px 20px rgba(79, 172, 254, 0.3);
+        }
+
+        .btn-live:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(79, 172, 254, 0.5);
+            color: #fff;
+        }
+
+        .btn-github {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-github:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.2);
+            border-color: rgba(255, 255, 255, 0.4);
+            color: #fff;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #909090;
+            text-decoration: none;
+            margin-bottom: 20px;
+            transition: color 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="background-effects">
+        <div class="blob shape-1"></div>
+        <div class="blob shape-2"></div>
+    </div>
+
+    <div>
+        <nav class="navbar">
+            <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Saker</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <header class="project-detail-header">
+        <div style="max-width: 900px; margin: 0 auto; text-align: left;">
+            <a href="projects.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+        </div>
+        <h1>Weather Forecast App</h1>
+        <div class="project-meta">
+            <span class="meta-item"><i class="far fa-calendar-alt"></i> October 2025</span>
+            <span class="meta-item"><i class="far fa-folder-open"></i> Geospatial Utility</span>
+            <span class="meta-item"><i class="fas fa-user"></i> Solo Project</span>
+        </div>
+    </header>
+
+    <main class="project-content-body">
+        <img src="https://placehold.co/600x400/191423/4a0e4e?text=Project+6" alt="Weather Forecast App" class="project-hero-img">
+
+        <h2>Project Overview</h2>
+        <p>The Weather Forecast App is a sleek and informative geospatial utility built with Svelte and TypeScript for maximum performance. It provides high-accuracy weather data and predictive forecasts for locations worldwide.</p>
+        <p>The app features an interactive map interface that visualizes precipitation, temperature, and wind speed in real-time. It uses multiple weather APIs to cross-reference data for improved prediction reliability.</p>
+
+        <h2>Key Features</h2>
+        <ul style="margin-left: 20px; margin-bottom: 20px;">
+            <li style="margin-bottom: 10px;"><strong>7-Day Detailed Forecast:</strong> Hourly predictions for temperature, humidity, and atmospheric pressure.</li>
+            <li style="margin-bottom: 10px;"><strong>Interactive Weather Maps:</strong> Visualize global weather patterns with high-resolution radar and satellite overlays.</li>
+            <li style="margin-bottom: 10px;"><strong>Severe Weather Alerts:</strong> Instant push notifications for critical weather events in the user's saved locations.</li>
+            <li style="margin-bottom: 10px;"><strong>Location Search:</strong> Fast, type-ahead search for millions of cities and landmarks worldwide.</li>
+        </ul>
+
+        <h2>Technologies Used</h2>
+        <div class="project-tech-stack">
+            <span class="tech-badge">SvelteKit</span>
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">OpenWeather API</span>
+            <span class="tech-badge">Leaflet.js</span>
+        </div>
+
+        <div class="project-actions">
+            <a href="#" class="action-btn btn-live"><i class="fas fa-external-link-alt"></i> View Live Demo</a>
+            <a href="#" class="action-btn btn-github"><i class="fab fa-github"></i> View Source Code</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Saif. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="scroll-to-top">
+                <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;"><i
+                        class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
